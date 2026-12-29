@@ -1,6 +1,6 @@
 {
   "name": "bare-stdio",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "Standard input/output streams for Bare",
   "exports": {
     "./package": "./package.json",
