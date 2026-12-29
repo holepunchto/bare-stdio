@@ -37,6 +37,7 @@ class IO {
           break
         case NAMED_PIPE:
           this._out = new Pipe(1, { eagerOpen: false })
+          this._out.push(null)
           this._out.unref()
           break
         default:
@@ -55,6 +56,7 @@ class IO {
           break
         case NAMED_PIPE:
           this._err = new Pipe(2, { eagerOpen: false })
+          this._err.push(null)
           this._err.unref()
           break
         default:

@@ -22,7 +22,7 @@ test('should work with ignore', async (t) => {
   })
 })
 
-test('should work with pipe', { skip: isWindows }, async (t) => {
+test('should work with pipe', async (t) => {
   t.plan(3)
 
   const child = spawn(execPath, [path.join(fixtures, 'print')], {
